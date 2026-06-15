@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+   <style>
+    .card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.card{
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(220,53,69,0.5);
+}
+.equipment-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.5s;
+    color:white;
+}
+
+.equipment-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 0 30px rgba(255,0,0,0.6);
+    border-color:#ff0000;
+}
+
+.equipment-card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.equipment-card .card-title{
+    color:#ff3b3b;
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+.equipment-card .card-text{
+    color:#ddd;
+}
+body{
+    background:
+    linear-gradient(rgba(0,0,0,0.85),
+    rgba(0,0,0,0.85)),
+    url("gym-bg.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+ .navbar {
+            margin-bottom: 20px;
+        }
+        .nav-link {
+            font-size: 1.1rem;
+             color: white;
+              transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: wheat;
+        }
+        .dropdown-menu {
+            background-color: #343a40;
+        }
+        .dropdown-item {
+            color: #fff;
+        }
+        .dropdown-item:hover {
+            background-color: blueviolet;
+        }
+        .form-control {
+            width: 200px;
+        }
+        .btn-outline-success {
+            border-color: #28a745;
+            color: #28a745;
+        }
+        .btn-outline-success:hover {
+            background-color: #28a745;
+            color: #fff;
+        }
+        
+            .carousel-item img {
+    height: 600px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
+            
+        
+        nav{
+          background-color: black;
+          font: bold;
+        }    
+        .navbar {
+    background-color: #000 !important;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.5);
+    
+}
+
+.navbar-brand img {
+    height: 70px;
+}
+   </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="powerhouse gym logo.PNG" alt="PowerHouse Gym Logo" title="PowerHouse Gym" ></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+       <li class="nav-item dropdown d-flex align-items-center">
+
+  <a class="nav-link" href="services.html">
+    Services
+  </a>
+
+  <a class="nav-link dropdown-toggle dropdown-toggle-split"
+     href="#"
+     data-bs-toggle="dropdown"
+     aria-expanded="false">
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="pt.html">Personal Training</a></li>
+    <li><a class="dropdown-item" href="gc.html">Group Classes</a></li>
+    <li><a class="dropdown-item" href="nutri.html">Nutrition Counseling</a></li>
+  </ul>
+
+</li>
+        <li class="nav-item">
+          <a class="nav-link" href="con.html">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    <h1 class="display-3 fw-bold text-center text-white">
+    World-Class Gym Equipment
+</h1>
+
+<p class="fs-4 text-center text-white">
+    Train with the latest fitness technology designed to maximize performance,
+    strength, endurance, and overall health.
+</p>
+<h2 class="text-danger mt-5">About Our Equipment</h2>
+
+<p class="text-white fs-5">
+    At PowerHouse Gym, we invest in premium-quality fitness equipment to ensure
+    every member gets the best workout experience. Our facility is equipped
+    with modern strength machines, advanced cardio equipment, free weights,
+    and functional training tools suitable for beginners and professional athletes.
+</p>
+<div class="container my-5">
+    <h2 class="text-center text-danger mb-4">
+        Equipment Categories
+    </h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+    <div class="card h-100 text-center shadow">
+        <img src="https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/w_1824,c_limit/e1e8160d-bcd7-4427-b953-2716fef115b5/the-5-benefits-of-running-on-a-treadmill-according-to-experts.jpg" class="card-img-top" alt="Cardio Equipment">
+        <div class="card-body">
+            <h5>Cardio Machines</h5>
+            <p>
+                Treadmills, exercise bikes, rowing machines,
+                stair climbers, and ellipticals for effective
+                cardiovascular training.
+            </p>
+        </div>
+    </div>
+</div>
+<div class="col-md-4">
+    <div class="card h-100 text-center shadow">
+        <img src="https://thesmartlocal.com/wp-content/uploads/2020/10/exercise-bikes-5.png" class="card-img-top" alt="Exercise Bike">
+        <div class="card-body">
+            <h5>Exercise Bikes</h5>
+            <p>
+                Perfect for endurance training,
+                fat burning, and cardiovascular fitness.
+            </p>
+        </div>
+    </div>
+</div>
+<div class="col-md-4">
+    <div class="card h-100 text-center shadow">
+        <img src="https://i5.walmartimages.com/seo/VIBESPARK-Adjustable-Weight-Bench-600lbs-4-in-1-Foldable-Workout-Set-Barbell-Rack-Resistance-Bands-Multi-Function-Strength-Training-Press-Exercise-Eq_057d27ef-f539-4cb9-80db-e45783460c35.910bee5624e53faf38effdb40a30cda0.jpeg" class="card-img-top" alt="Bench Press">
+        <div class="card-body">
+            <h5>Bench Press Station</h5>
+            <p>
+                Professional bench press setup for building
+                chest, shoulder, and arm strength.
+            </p>
+        </div>
+    </div>
+</div>
+<div class="col-md-4">
+    <div class="card h-100 text-center shadow">
+        <img src="https://www.ritfitsports.com/cdn/shop/files/M1_PRO_39da068b-226a-462a-89c5-77ab749f60ce.jpg?v=1755847647&width=1200" class="card-img-top" alt="Smith Machine">
+        <div class="card-body">
+            <h5>Smith Machine</h5>
+            <p>
+                Safe and effective strength training
+                for squats, presses, and lunges.
+            </p>
+        </div>
+    </div>
+</div>
+<div class="col-md-4">
+    <div class="card h-100 text-center shadow">
+        <img src="https://www.verywellfit.com/thmb/sLjCakx5p3ORBczgkK-kr4oO5ao=/fit-in/1500x1000/filters:no_upscale():max_bytes(150000):strip_icc()/amazon-bowflex-selecttech-552-adjustable-dumbbells-882eb866f77d4d34809fbe656f7676f6.jpg" class="card-img-top" alt="Dumbbells">
+        <div class="card-body">
+            <h5>Dumbbells</h5>
+            <p>
+                Wide range of dumbbells for beginners,
+                intermediate, and advanced lifters.
+            </p>
+        </div>
+    </div>
+</div>
+<div class="col-md-4">
+    <div class="card h-100 text-center shadow">
+        <img src="https://fitnessmasters.com.au/wp-content/uploads/2021/06/jg5000_1_big1-1024x758.jpg" class="card-img-top" alt="Cable Machine">
+        <div class="card-body">
+            <h5>Cable Machine</h5>
+            <p>
+                Versatile machine for full-body workouts,
+                muscle isolation, and functional training.
+            </p>
+        </div>
+    </div>
+</div>
+<div class="text-center mt-5">
+    <h2 class="text-white">
+        Unlock Your Full Potential
+    </h2>
+
+    <p class="text-light">
+        Train with premium equipment and achieve extraordinary results.
+    </p>
+
+    <a href="#" class="btn btn-danger btn-lg px-5">
+        Start Training Today
+    </a>
+</div>
+<footer class="bg-black text-white text-center py-4 mt-5">
+    <h4>POWERHOUSE GYM</h4>
+    <p>Train Hard • Stay Strong</p>
+    <p>📞 +91 8778498248</p>
+    <p>📍 Madurai, Tamil Nadu</p>
+    <p>© 2026 PowerHouse Gym</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
+</body>
+</html>

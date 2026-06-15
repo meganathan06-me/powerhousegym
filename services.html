@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <title>services</title>
+    <style>
+         .navbar {
+            margin-bottom: 20px;
+        }
+        .nav-link {
+            font-size: 1.1rem;
+             color: white;
+              transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: wheat;
+        }
+        .dropdown-menu {
+            background-color: #343a40;
+        }
+        .dropdown-item {
+            color: #fff;
+        }
+        .dropdown-item:hover {
+            background-color: blueviolet;
+        }
+        .form-control {
+            width: 200px;
+        }
+        .btn-outline-success {
+            border-color: #28a745;
+            color: #28a745;
+        }
+        .btn-outline-success:hover {
+            background-color: #28a745;
+            color: #fff;
+        }
+        
+            .carousel-item img {
+    height: 600px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
+            
+        
+        nav{
+          background-color: black;
+          font: bold;
+        }    
+        .navbar {
+    background-color: #000 !important;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.5);
+    
+}
+.navbar-brand img {
+    height: 70px;
+}
+        .service-card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.service-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(220,53,69,0.5);
+}
+ span{
+    margin-left: 48%;
+ }           
+        
+    </style>
+</head>
+<body>
+     <nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="powerhouse gym logo.PNG" alt="PowerHouse Gym Logo" title="PowerHouse Gym" ></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+       <li class="nav-item dropdown d-flex align-items-center">
+
+  <a class="nav-link" href="services.html">
+    Services
+  </a>
+
+  <a class="nav-link dropdown-toggle dropdown-toggle-split"
+     href="#"
+     data-bs-toggle="dropdown"
+     aria-expanded="false">
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="pt.html">Personal Training</a></li>
+    <li><a class="dropdown-item" href="gc.html">Group Classes</a></li>
+    <li><a class="dropdown-item" href="nutri.html">Nutrition Counseling</a></li>
+  </ul>
+
+</li>
+        <li class="nav-item">
+          <a class="nav-link" href="con.html">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    <section class="text-center py-5 bg-dark text-white">
+    <h1 class="display-3 text-danger fw-bold">
+        Our Services
+    </h1>
+    <p class="lead">
+        Transform Your Body, Mind, and Lifestyle with PowerHouse Gym
+    </p>
+</section>
+</div>
+ <div class="container my-5">
+
+    <div class="row g-4">
+
+        <!-- Personal Training -->
+
+        <div class="col-12 col-md-4">
+            <div class="card h-100 shadow service-card">
+
+                <img src="https://images.openai.com/static-rsc-4/K8C3ayMJoN2uCU1bczdvL-1Gr9X81fJOJUFHoa6ZvyBeLrCr9XkKJtWNTbSsXkx2gAiM1lfVkbK0Fe0Sfu2BA8a0xGajGJS0IhqLFHxEUaVFJjd-bXNiMNFY6HD3TDClhDWR8fe62SXT5dkXVJfPEMYoeg8H-n1HWw_BVLJrMvHqwFTIquq0y6f81xc_OTM0?purpose=fullsize"
+                     class="card-img-top"
+                     alt="Personal Training">
+
+                <div class="card-body text-center">
+
+                    <h3 class="text-danger">
+                        Personal Training
+                    </h3>
+
+                    <p>
+                        Achieve your goals faster with one-on-one coaching,
+                        customized workout plans, and expert guidance.
+                    </p>
+
+                    <ul class="list-unstyled">
+                        <li>✓ Personalized Workouts</li>
+                        <li>✓ Progress Tracking</li>
+                        <li>✓ Strength Building</li>
+                        <li>✓ Weight Loss Support</li>
+                    </ul>
+
+                    <a href="pt.html" class="btn btn-danger">
+                        Learn More
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Group Classes -->
+
+        <div class="col-12 col-md-4">
+            <div class="card h-100 shadow service-card">
+
+                <img src="https://images.openai.com/static-rsc-4/NnGK6P8Ij6XJeJJvomj7_SILh7EoKQlO4ogGAe_a1obwmaRheQ6AjP6u47aQ-nlQ6BsLPIy5xNTxZcBLiVflZMo6e6urxgRtBAK7BOfqHwffo04Eh5U8Q4En8n-HwkUaTsvSFFii1i1bAZVPLbd6nJq4hHVbRYlqS9xBeb-uLGuUbfG8VT5iRwNOY_PInN3M?purpose=fullsize"
+                     class="card-img-top"
+                     alt="Group Classes">
+
+                <div class="card-body text-center">
+
+                    <h3 class="text-danger">
+                        Group Classes
+                    </h3>
+
+                    <p>
+                        Stay motivated through exciting group workouts
+                        designed for all fitness levels.
+                    </p>
+
+                    <ul class="list-unstyled">
+                        <li>✓ Zumba</li>
+                        <li>✓ HIIT</li>
+                        <li>✓ Yoga</li>
+                        <li>✓ Functional Fitness</li>
+                    </ul>
+
+                    <a href="gc.html" class="btn btn-danger">
+                        Learn More
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Nutrition Counseling -->
+
+        <div class="col-12 col-md-4">
+            <div class="card h-100 shadow service-card">
+
+                <img src="https://images.openai.com/static-rsc-4/fy1-OUJRnlmal50kJVzMdlCP854KSjS8tRrVsh1xdb-mcClf2Z0MR3cY1_jHbQOYQpzckPuI5hcjtl3TMCf7mCZkYi4cahPGmjPJYme3D6V6WulnRin17LRq6Z2FFRBHKsygFk9_ORavimmVrEFF7199aBqAEu3QYOR9kW0joVS5arAL7aZX0ySF23gVEhBE?purpose=fullsize"
+                     class="card-img-top"
+                     alt="Nutrition Counseling">
+
+                <div class="card-body text-center">
+
+                    <h3 class="text-danger">
+                        Nutrition Counseling
+                    </h3>
+
+                    <p>
+                        Get personalized meal plans and nutrition guidance
+                        to maximize your fitness results.
+                    </p>
+
+                    <ul class="list-unstyled">
+                        <li>✓ Diet Planning</li>
+                        <li>✓ Weight Management</li>
+                        <li>✓ Muscle Gain Nutrition</li>
+                        <li>✓ Healthy Lifestyle Support</li>
+                    </ul>
+
+                    <a href="nutri.html" class="btn btn-danger">
+                        Learn More
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+<span><a href="#" class="btn btn-danger btn-lg">
+        Join Now
+    </a></span>
+    <footer class="bg-black text-white text-center py-4 mt-5">
+    <h4>POWERHOUSE GYM</h4>
+    <p>Train Hard • Stay Strong</p>
+    <p>📞 +91 8778498248</p>
+    <p>📍 Madurai, Tamil Nadu</p>
+    <p>© 2026 PowerHouse Gym</p>
+</footer>
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

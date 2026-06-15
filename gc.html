@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>group class</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    /* Page Background */
+body{
+    background-color:#f8f9fa;
+}
+ .navbar {
+            margin-bottom: 20px;
+        }
+        .nav-link {
+            font-size: 1.1rem;
+             color: white;
+              transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: wheat;
+        }
+        .dropdown-menu {
+            background-color: #343a40;
+        }
+        .dropdown-item {
+            color: #fff;
+        }
+        .dropdown-item:hover {
+            background-color: blueviolet;
+        }
+        .form-control {
+            width: 200px;
+        }
+        .btn-outline-success {
+            border-color: #28a745;
+            color: #28a745;
+        }
+        .btn-outline-success:hover {
+            background-color: #28a745;
+            color: #fff;
+        }
+        
+            .carousel-item img {
+    height: 600px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
+            
+        
+        nav{
+          background-color: black;
+          font: bold;
+        }    
+        .navbar {
+    background-color: #000 !important;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.5);
+    
+}.navbar-brand img {
+    height: 70px;
+}
+/* Hero Section */
+.hero-section{
+    background: linear-gradient(
+        135deg,
+        #000000,
+        #1a1a1a,
+        #111111
+    );
+    color:white;
+    padding:80px 0;
+}
+
+.hero-section h1{
+    font-weight:bold;
+    color:#dc3545;
+}
+
+/* Class Cards */
+.program-card{
+    background:#1b1b1b;
+    color:white;
+    padding:30px 20px;
+    border-radius:20px;
+    border-top:4px solid #dc3545;
+    transition:0.4s;
+    height:100%;
+}
+
+.program-card h1{
+    font-size:3rem;
+}
+
+.program-card h4{
+    color:#dc3545;
+    margin:15px 0;
+}
+
+.program-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(220,53,69,.5);
+}
+
+/* Schedule Table */
+.table{
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.table thead{
+    background:#dc3545;
+    color:white;
+}
+
+/* Pricing Cards */
+.price-card{
+    background:#1b1b1b;
+    color:white;
+    padding:30px;
+    border-radius:20px;
+    transition:0.4s;
+    border-top:4px solid #dc3545;
+    height:100%;
+}
+
+.price-card h2{
+    color:#dc3545;
+    font-weight:bold;
+}
+
+.price-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(220,53,69,.5);
+}
+
+/* CTA Section */
+.cta-section{
+    background:#111;
+    color:white;
+    padding:60px 0;
+}
+
+.cta-section h2{
+    color:#dc3545;
+}
+
+/* Buttons */
+.btn-danger{
+    border-radius:30px;
+    padding:10px 25px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .hero-section{
+        padding:50px 0;
+    }
+
+    .hero-section h1{
+        font-size:2.5rem;
+    }
+
+    .program-card h1{
+        font-size:2.5rem;
+    }
+}
+.price-card{
+    background:#1b1b1b;
+    color:white;
+    padding:30px;
+    border-radius:20px;
+    border-top:4px solid #dc3545;
+    transition:0.4s;
+    height:100%;
+}
+
+.price-card h1{
+    color:#dc3545;
+    font-size:3rem;
+    font-weight:bold;
+}
+
+.price-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(220,53,69,.5);
+}
+
+.popular{
+    border:2px solid #dc3545;
+    transform:scale(1.05);
+}
+</style>
+<body>
+     <nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="powerhouse gym logo.PNG" alt="PowerHouse Gym Logo" title="PowerHouse Gym" ></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+       <li class="nav-item dropdown d-flex align-items-center">
+
+  <a class="nav-link" href="services.html">
+    Services
+  </a>
+
+  <a class="nav-link dropdown-toggle dropdown-toggle-split"
+     href="#"
+     data-bs-toggle="dropdown"
+     aria-expanded="false">
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="pt.html">Personal Training</a></li>
+    <li><a class="dropdown-item" href="gc.html">Group Classes</a></li>
+    <li><a class="dropdown-item" href="nutri.html">Nutrition Counseling</a></li>
+  </ul>
+
+</li>
+        <li class="nav-item">
+          <a class="nav-link" href="con.html">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    <section class="bg-dark text-white text-center py-5">
+    <h1 class="display-2 text-danger fw-bold">
+        Group Classes
+    </h1>
+
+    <p class="lead">
+        Train Together. Stay Motivated. Achieve More.
+    </p>
+</section>
+<div class="container my-5">
+    <h2 class="text-danger">Why Choose Group Classes?</h2>
+
+    <p>
+        Our group fitness classes combine expert coaching,
+        motivation, and community support to make every workout
+        enjoyable and effective. Whether you're a beginner or an
+        experienced athlete, there's a class for you.
+    </p>
+</div>
+<div class="row g-4">
+
+    <div class="col-md-4">
+        <div class="program-card text-center">
+            <h1>💃</h1>
+            <h4>Zumba</h4>
+            <p>Fun dance-based workouts for weight loss and fitness.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="program-card text-center">
+            <h1>🔥</h1>
+            <h4>HIIT</h4>
+            <p>High-intensity workouts for maximum calorie burn.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="program-card text-center">
+            <h1>🧘</h1>
+            <h4>Yoga</h4>
+            <p>Improve flexibility, balance, and mental wellness.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="program-card text-center">
+            <h1>🏃</h1>
+            <h4>Aerobics</h4>
+            <p>Boost cardiovascular health and endurance.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="program-card text-center">
+            <h1>💪</h1>
+            <h4>Body Conditioning</h4>
+            <p>Full-body workouts for strength and fitness.</p>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="program-card text-center">
+            <h1>⚡</h1>
+            <h4>Functional Training</h4>
+            <p>Improve mobility and everyday movement patterns.</p>
+        </div>
+    </div>
+
+</div>
+<table class="table table-dark table-striped">
+    <thead>
+        <tr>
+            <th>Class</th>
+            <th>Days</th>
+            <th>Time</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Zumba</td>
+            <td>Mon, Wed, Fri</td>
+            <td>6:00 PM</td>
+        </tr>
+        <tr>
+            <td>HIIT</td>
+            <td>Tue, Thu</td>
+            <td>7:00 PM</td>
+        </tr>
+        <tr>
+            <td>Yoga</td>
+            <td>Daily</td>
+            <td>6:00 AM</td>
+        </tr>
+    </tbody>
+</table>
+<section class="container my-5">
+
+    <h2 class="text-center text-danger fw-bold mb-5">
+        Group Classes Membership Fees
+    </h2>
+
+    <div class="row g-4">
+
+        <!-- Weekly Plan -->
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="price-card text-center">
+                <h3>Weekly</h3>
+                <h1>₹499</h1>
+                <p>7 Days Access</p>
+                <hr>
+                <p>✓ All Group Classes</p>
+                <p>✓ Trainer Support</p>
+                <p>✓ Flexible Timings</p>
+                <button class="btn btn-danger">
+                    Join Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Monthly Plan -->
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="price-card popular text-center">
+                <span class="badge bg-danger">
+                    Most Popular
+                </span>
+
+                <h3>Monthly</h3>
+                <h1>₹1499</h1>
+                <p>30 Days Access</p>
+                <hr>
+                <p>✓ Unlimited Classes</p>
+                <p>✓ Trainer Support</p>
+                <p>✓ Fitness Tracking</p>
+
+                <button class="btn btn-danger">
+                    Join Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Quarterly Plan -->
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="price-card text-center">
+                <h3>Quarterly</h3>
+                <h1>₹3999</h1>
+                <p>3 Months Access</p>
+                <hr>
+                <p>✓ Unlimited Classes</p>
+                <p>✓ Priority Booking</p>
+                <p>✓ Fitness Assessment</p>
+
+                <button class="btn btn-danger">
+                    Join Now
+                </button>
+            </div>
+        </div>
+
+        <!-- Annual Plan -->
+        <div class="col-12 col-md-6 col-lg-3">
+            <div class="price-card text-center">
+                <h3>Annual</h3>
+                <h1>₹12999</h1>
+                <p>12 Months Access</p>
+                <hr>
+                <p>✓ Unlimited Classes</p>
+                <p>✓ Premium Support</p>
+                <p>✓ Exclusive Events</p>
+
+                <button class="btn btn-danger">
+                    Join Now
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<div class="text-center my-5">
+    <h2 class="text-danger">
+        Join Our Next Class Today!
+    </h2>
+
+    <a href="#" class="btn btn-danger btn-lg">
+        Book Your Spot
+    </a>
+</div>
+<footer class="bg-black text-white text-center py-4 mt-5">
+    <h4>POWERHOUSE GYM</h4>
+    <p>Train Hard • Stay Strong</p>
+    <p>📞 +91 8778498248</p>
+    <p>📍 Madurai, Tamil Nadu</p>
+    <p>© 2026 PowerHouse Gym</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</body>
+</html>

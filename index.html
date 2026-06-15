@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerHouse Gym</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #111;
+            object-fit: cover ;
+        }
+        .navbar {
+            margin-bottom: 20px;
+        }
+        .nav-link {
+            font-size: 1.1rem;
+             color: white;
+              transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: wheat;
+        }
+        .dropdown-menu {
+            background-color: #343a40;
+        }
+        .dropdown-item {
+            color: #fff;
+        }
+        .dropdown-item:hover {
+            background-color: blueviolet;
+        }
+        .form-control {
+            width: 200px;
+        }
+        .btn-outline-success {
+            border-color: #28a745;
+            color: #28a745;
+        }
+        .btn-outline-success:hover {
+            background-color: #28a745;
+            color: #fff;
+        }
+        
+            .carousel-item img {
+    height: 600px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
+            
+        
+        nav{
+          background-color: black;
+          font: bold;
+        }    
+        .navbar {
+    background-color: #000 !important;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.5);
+    
+}
+
+.card {
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(220, 53, 69, 0.6);
+}
+        .card {
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(220,53,69,.5);
+}
+    .join-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px red;
+}       
+.stat-box {
+    background: #1a1a1a;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 5px solid red;
+}
+.card {
+    margin-bottom: 20px;
+}
+.navbar-brand img {
+    height: 70px;
+}
+
+@media (max-width: 768px) {
+    .navbar-brand img {
+        height: 50px;
+    }
+}
+        </style>
+  </head>
+<body>
+    <nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="powerhouse gym logo.PNG" alt="PowerHouse Gym Logo" title="PowerHouse Gym" ></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+       <li class="nav-item dropdown d-flex align-items-center">
+
+  <a class="nav-link" href="services.html">
+    Services
+  </a>
+
+  <a class="nav-link dropdown-toggle dropdown-toggle-split"
+     href="#"
+     data-bs-toggle="dropdown"
+     aria-expanded="false">
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="pt.html">Personal Training</a></li>
+    <li><a class="dropdown-item" href="gc.html">Group Classes</a></li>
+    <li><a class="dropdown-item" href="nutri.html">Nutrition Counseling</a></li>
+  </ul>
+
+</li>
+        <li class="nav-item">
+          <a class="nav-link" href="con.html">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+   <div id="carouselExampleFade"
+     class="carousel slide carousel-fade"
+     data-bs-ride="carousel"
+     data-bs-interval="3000">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="image1.PNG" class="d-block w-100" alt="Gym Motivation Quote">
+    </div>
+    <div class="carousel-item">
+      <img src="i2.PNG" class="d-block w-100" alt="Gym Motivation Quote">
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.pinimg.com/originals/c8/2b/50/c82b50f9d627c15ede942870115bac8f.jpg" class="d-block w-100" alt="Gym Motivation Quote">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+  <h1 class="text-center display-3 display-md-1 fw-bold text-primary">Welcome to PowerHouse Gym</h1><br>
+  <p class="text-center  h4 fw-light" style="color: wheat;">Your ultimate fitness destination. Join us to achieve your fitness goals with our state-of-the-art facilities and expert trainers.</p> <br>
+  <br>
+  <div class="container text-center">
+
+
+</div>
+<div class="one">
+ <div class="container text-center">
+  <div class="row">
+    <div class="col">
+      <h2 class="text-center text-danger fw-bold"> 150+ Branches crossover India</h2><br>
+    </div>
+    <div class="col">
+      <h2 class="text-center text-danger fw-bold">20+ Expect Trainers</h2><br><br>
+    </div>
+    <div class="col">
+      <h2 class="text-center text-danger fw-bold">1000+ stastified Custorms</h2><br>
+    </div>
+ </div>
+    </div>
+  </div>
+  <div class="container text-center">
+  <div class="row">
+    <div class="col-md">
+      <div class="card" style="width: 18rem;">
+  <img src="bt.PNG" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Best Equipments</h5>
+    <p class="card-text">No compromises, no limits—just world-class gym equipment designed to push your boundaries.
+Experience smooth transitions, ergonomic designs, and the ultimate setup for your fitness goals.</p>
+    <a href="bq.html" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+    </div>
+    <div class="col-md">
+      <div class="card" style="width: 18rem;">
+  <img src="pt.PNG" class="card-img-top" alt="pt">
+  <div class="card-body">
+    <h5 class="card-title">Our Best PT</h5>
+    <p class="card-text">With a powerful roster of 20+ certified PT experts, we don't do one-size-fits-all fitness. No matter your goal, we have the perfect specialized coach to fast-track your results!</p>
+    <a href="pt.html" class="btn btn-primary">check PT</a>
+  </div>
+</div>
+    </div>
+     <div class="col-md">
+      <div class="card" style="width: 18rem;">
+  <img src="n.PNG" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Nutrions</h5>
+    <p class="card-text">Premium Quality Guaranteed: From bioavailable daily vitamin boosters to clean whey isolates, our products are engineered to fuel your active lifestyle safely.
+
+
+    </p>
+    <a href="nutri.html" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+    </div>
+  </div>
+</div>
+ <section class="container mt-5">
+    <h2 class="text-center text-danger fw-bold">Customer Reviews</h2>
+
+    <div class="card p-4 mt-3">
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Your Name</label>
+                <input type="text" class="form-control" placeholder="Enter your name">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Your Review</label>
+                <textarea class="form-control" rows="4" placeholder="Write your review"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-danger">Submit Review</button>
+        </form>
+    </div>
+
+    <div class="mt-4">
+        <div class="card p-3 mb-3">
+            <h5>Rahul Kumar ⭐⭐⭐⭐⭐</h5>
+            <p>Excellent gym with modern equipment and supportive trainers.</p>
+        </div>
+
+        <div class="card p-3 mb-3">
+            <h5>Priya Sharma ⭐⭐⭐⭐</h5>
+            <p>Clean environment and great workout atmosphere.</p>
+        </div>
+    </div>
+</section>
+<div class="text-center mt-4">
+    <a href="#" class="btn btn-danger btn-lg join-btn">
+        Join Now
+    </a>
+</div>
+
+<footer class="bg-black text-white text-center py-4 mt-5">
+    <h4>POWERHOUSE GYM</h4>
+    <p>Train Hard • Stay Strong</p>
+    <p>📞 +91 8778498248</p>
+    <p>📍 Madurai, Tamil Nadu</p>
+    <p>© 2026 PowerHouse Gym</p>
+</footer>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

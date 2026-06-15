@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | PowerHouse Gym</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+body{
+    background: linear-gradient(135deg,#000,#1a1a1a,#111);
+    min-height:100vh;
+    color:white;
+}
+
+.contact-section{
+    padding:80px 0;
+}
+
+.contact-card{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 40px rgba(255,0,0,.25);
+}
+
+.contact-title{
+    font-size:3rem;
+    font-weight:800;
+    color:#dc3545;
+}
+
+.form-control{
+    background:#222;
+    border:none;
+    color:white;
+    padding:15px;
+}
+
+.form-control:focus{
+    background:#222;
+    color:white;
+    box-shadow:0 0 15px rgba(220,53,69,.6);
+}
+
+.btn-premium{
+    background:#dc3545;
+    border:none;
+    padding:12px 35px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn-premium:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 20px red;
+}
+
+.info-box{
+    padding:25px;
+    border-left:4px solid #dc3545;
+    background:#151515;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.info-box i{
+    color:#dc3545;
+    font-size:24px;
+    margin-right:10px;
+}
+.navbar {
+            margin-bottom: 20px;
+        }
+        .nav-link {
+            font-size: 1.1rem;
+             color: white;
+              transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: wheat;
+        }
+        .dropdown-menu {
+            background-color: #343a40;
+        }
+        .dropdown-item {
+            color: #fff;
+        }
+        .dropdown-item:hover {
+            background-color: blueviolet;
+        }
+        .form-control {
+            width: 200px;
+        }
+        .btn-outline-success {
+            border-color: #28a745;
+            color: #28a745;
+        }
+        .btn-outline-success:hover {
+            background-color: #28a745;
+            color: #fff;
+        }
+        
+            .carousel-item img {
+    height: 600px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 250px;
+    }
+}
+            
+        
+        nav{
+          background-color: black;
+          font: bold;
+        }    
+        .navbar {
+    background-color: #000 !important;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.5);
+    
+}.navbar-brand img {
+    height: 70px;
+}
+</style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="powerhouse gym logo.PNG" alt="PowerHouse Gym Logo" title="PowerHouse Gym" ></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+       <li class="nav-item dropdown d-flex align-items-center">
+
+  <a class="nav-link" href="services.html">
+    Services
+  </a>
+
+  <a class="nav-link dropdown-toggle dropdown-toggle-split"
+     href="#"
+     data-bs-toggle="dropdown"
+     aria-expanded="false">
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="pt.html">Personal Training</a></li>
+    <li><a class="dropdown-item" href="gc.html">Group Classes</a></li>
+    <li><a class="dropdown-item" href="nutri.html">Nutrition Counseling</a></li>
+  </ul>
+
+</li>
+        <li class="nav-item">
+          <a class="nav-link" href="con.html">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div class="container contact-section">
+
+<div class="text-center mb-5">
+    <h1 class="contact-title">Contact PowerHouse Gym</h1>
+    <p class="text-light">We're here to help you achieve your fitness goals.</p>
+</div>
+
+<div class="row g-4">
+
+    <div class="col-lg-7">
+        <div class="contact-card">
+
+            <h3 class="mb-4">Send Us a Message</h3>
+
+            <form>
+                <div class="mb-3"><label>Name:</label>
+                    <input type="text" class="form-control" placeholder="Your Name">
+                </div>
+
+                <div class="mb-3"><label>Email Address</label>
+                    <input type="email" class="form-control" placeholder="Email Address">
+                </div>
+
+                <div class="mb-3"><label>subject</label>
+                    <input type="text" class="form-control" placeholder="Subject">
+                </div>
+
+                <div class="mb-4"><label>Message/revivew</label>
+                    <textarea class="form-control" rows="5" placeholder="Your Message"></textarea>
+                </div>
+
+                <button class="btn btn-premium">
+                    Send Message
+                </button>
+            </form>
+
+        </div>
+    </div>
+
+    <div class="col-lg-5">
+
+        <div class="info-box">
+            <h4><i class="fas fa-phone"></i> Phone</h4>
+            <p>+91 8778498248</p>
+        </div>
+
+        <div class="info-box">
+            <h4><i class="fas fa-location-dot"></i> Address</h4>
+            <p>Madurai, Tamil Nadu</p>
+        </div>
+
+        <div class="info-box">
+            <h4><i class="fas fa-envelope"></i> Email</h4>
+            <p>info@powerhousegym.com</p>
+        </div>
+
+        <div class="info-box">
+            <h4><i class="fas fa-clock"></i> Working Hours</h4>
+            <p>Mon - Sat : 5:00 AM - 11:00 PM</p>
+            <p>Sunday : 6:00 AM - 9:00 PM</p>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>
